@@ -1,0 +1,9 @@
+Avvio in locale:
+  cd /Users/claudia/Downloads/Archivio/neomarine-sito
+  python3 -m http.server 8080
+poi apri http://localhost:8080/noleggio/index.html
+
+File della prenotazione:
+  noleggio/index.html  (sezione <section class="bk" id="prenota">)
+  css/booking.css
+  js/booking.js
